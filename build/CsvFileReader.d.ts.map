@@ -1,0 +1,1 @@
+{"version":3,"file":"CsvFileReader.d.ts","sourceRoot":"","sources":["../src/CsvFileReader.ts"],"names":[],"mappings":"AAIA,8BAAsB,aAAa,CAAC,CAAC;IAIhB,QAAQ,EAAE,MAAM;IAHnC,IAAI,EAAE,CAAC,EAAE,CAAM;IACf,QAAQ,CAAC,MAAM,CAAC,GAAG,EAAE,MAAM,EAAE,GAAG,CAAC;gBAEd,QAAQ,EAAE,MAAM;IAEnC,IAAI,IAAI,IAAI;CAWb"}
